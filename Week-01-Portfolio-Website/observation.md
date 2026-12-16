@@ -72,6 +72,15 @@ A login page provides a user interface for entering credentials to access a webs
 ## 12. Result
 Successfully designed and developed a personal portfolio website with a login page and gained practical exposure to website development and deployment.
 
+### Portfolio Website Repository
+
+The portfolio website developed as part of this activity is available on GitHub.
+
+**GitHub Repository:** [My Portfolio](https://github.com/Raghavi-codes2007/MyPortfolio)
+
+The repository contains the source files used to build and organise my personal portfolio website.
+
+
 ## 13. Personal Reflection
 This was my first practical activity in Full Stack Technologies. It helped me understand how a website is planned, designed and published. I also gained confidence in working with GitHub and developing my own portfolio.
 
