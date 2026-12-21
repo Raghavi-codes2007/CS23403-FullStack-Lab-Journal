@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Record Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="brand">
+            <h1>Student Record Explorer</h1>
+            <p>Smart Student Record Management</p>
+        </div>
+        <span class="status">● System Online</span>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <div>
+                <h2>Student Dashboard</h2>
+                <p>Manage, search and analyze student records.</p>
+            </div>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <span>Total Students</span>
+                <h2 id="totalStudents">0</h2>
+            </div>
+            <div class="stat-card">
+                <span>Average Mark</span>
+                <h2 id="averageMark">0</h2>
+            </div>
+            <div class="stat-card">
+                <span>Highest Mark</span>
+                <h2 id="highestMark">0</h2>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>Add Student Record</h2>
+
+            <form id="studentForm">
+                <input type="text" id="studentName"
+                    placeholder="Student Name" required>
+
+                <input type="text" id="subject"
+                    placeholder="Subject" required>
+
+                <input type="number" id="mark"
+                    placeholder="Mark (0-100)"
+                    min="0" max="100" required>
+
+                <button type="submit">+ Add Student</button>
+            </form>
+        </section>
+
+        <section class="panel">
+            <div class="section-heading">
+                <h2>Student Records</h2>
+                <input type="search" id="searchInput"
+                    placeholder="Search name or subject...">
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Subject</th>
+                            <th>Mark</th>
+                            <th>Grade</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="studentTable"></tbody>
+                </table>
+            </div>
+
+            <div class="actions">
+                <button id="exportBtn">Export JSON</button>
+
+                <label class="import-btn">
+                    Import JSON
+                    <input type="file" id="importFile"
+                        accept=".json,application/json" hidden>
+                </label>
+
+                <button id="resetBtn" class="reset-btn">
+                    Reset Sample Data
+                </button>
+            </div>
+
+            <p id="message" role="status"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>JavaScript Experiment Lab | Full Stack Technologies</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
