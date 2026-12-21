@@ -78,8 +78,24 @@ The File API, `JSON.stringify()`, `JSON.parse()` and Blob are used for importing
 No backend server, database or Node.js installation is required.
 
 ## 📸 Application Screenshots
+## 📸 Application Screenshots
 
-Screenshots of the dashboard and application functionality will be added here.
+### 1. Student Dashboard
+<img width="1920" height="908" alt="1" src="https://github.com/user-attachments/assets/ef51425f-4252-4586-8573-7d87335dc78b" />
+
+
+### 2. Add Student
+<img width="940" height="714" alt="2" src="https://github.com/user-attachments/assets/c1d711ef-fd37-415a-ae1b-e7d28a401915" />
+
+
+### 3. Search Records
+<img width="1038" height="626" alt="3" src="https://github.com/user-attachments/assets/72ca9527-dac6-427e-9825-57b7cff338de" />
+
+
+### 4. JSON Import and Export
+![JSON Import and Export](screenshots/json-import-export.png)
+<img width="991" height="835" alt="5" src="https://github.com/user-attachments/assets/fd43bf99-8b61-4447-bd98-2d502c4ae4f1" />
+
 
 ## 🧪 Result
 
