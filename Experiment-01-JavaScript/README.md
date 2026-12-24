@@ -51,6 +51,11 @@ Experiment-01-JavaScript/
 └── README.md
 ```
 
+🌐 Live Application
+
+Visit Student Record Explorer[[https://raghavi-codes2007.github.io/CS23403-FullStack-Lab-Journal/Experiment-01-JavaScript/](https://raghavi-codes2007.github.io/CS23403-FullStack-Lab-Journal/Experiment-01-JavaScript/?utm_source=chatgpt.com)]
+
+
 ## 📚 JavaScript Concepts Demonstrated
 
 ### 1. Functions
