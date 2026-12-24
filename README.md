@@ -6,8 +6,8 @@ This repository contains my weekly laboratory activities and practical implement
 
 | **Week** | **Activity** | **Description** |
 | -------- | ------------ | --------------- |
-| Week 01 | [Portfolio Website][(PASTE_WEEK_01_LINK)](https://github.com/Raghavi-codes2007/CS23403-FullStack-Lab-Journal/tree/main/Week-01-Portfolio-Website) | Personal portfolio website development |
-| Week 02 | [Lab Activity][(PASTE_WEEK_02_LINK)](https://github.com/Raghavi-codes2007/CS23403-FullStack-Lab-Journal/blob/main/Week-02-Lab-Activity.md) | Practical implementation and documentation |
+| Week 01 | [(_WEEK_01_LINK)](https://github.com/Raghavi-codes2007/CS23403-FullStack-Lab-Journal/tree/main/Week-01-Portfolio-Website) | Personal portfolio website development |
+| Week 02 | [(_WEEK_02_LINK)](https://github.com/Raghavi-codes2007/CS23403-FullStack-Lab-Journal/blob/main/Week-02-Lab-Activity.md) | Practical implementation and documentation |
 | Week 03 | [Student Record Explorer](https://github.com/Raghavi-codes2007/CS23403-FullStack-Lab-Journal/tree/main/Experiment-01-JavaScript) | JavaScript-based student record management application |
 
 ## 🛠️ Technologies Used
